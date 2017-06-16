@@ -1,1 +1,1 @@
-![](https://github.com/dlwngml0504/cs494/blob/master/OSS_juhee.pdf)
+[https://github.com/dlwngml0504/cs494/blob/master/OSS_juhee.pdf](https://github.com/dlwngml0504/cs494/blob/master/OSS_juhee.pdf)
